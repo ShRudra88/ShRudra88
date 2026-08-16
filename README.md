@@ -1,32 +1,80 @@
-### Hi there 👋, I'm Md. Sakhawat Hosen  
-#### Software Engineer | Flutter Developer  
+# Hi 👋 I'm Md. Sakhawat Hosen
 
-I'm a Computer Science and Engineering graduate passionate about **Flutter app development** and **competitive programming**.  
-With 2000+ problems solved across **Codeforces**, **CodeChef**, and **AtCoder**, and active participation in numerous **programming contests**, I thrive on challenges and continuous growth.  
-I love building scalable, user-friendly mobile apps using **Flutter**, **Firebase**, and **clean architecture**, while constantly learning and improving every day.  
-Currently, I'm also exploring **open-source contributions** to collaborate and grow with the global developer community.
+### Mobile Application Developer | Flutter & Dart
 
----
+Mobile Application Developer with **2+ years of experience** building
+cross-platform applications using **Flutter and Dart**.
 
-### 🛠️ Tech Stack
-💻 **Languages:** Dart, C, C++, Java  
-📱 **Framework:** Flutter  
-☁️ **Backend & Tools:** Firebase, REST API, BloC, GetX, Git, GitHub, JSON, Android Studio, Microsoft Teams, Jira  
-⚙️ **Core Skills:** Data Structures, Algorithms, OOP, Database, Clean Architecture  
+Experienced in **BLoC, GetX, REST APIs, Firebase, Clean Architecture,
+App Testing, Debugging, Bug Fixing, Performance Optimization**, and
+**AI-assisted development using Prompt Engineering**.
+
+Solved **2,000+ programming problems** and participated in **250+ contests**,
+including **ICPC Asia Dhaka Regional 2024**.
 
 ---
 
-### 🌍 Let's Connect
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="linkedin" height="30">](https://www.linkedin.com/in/shr88/)
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="facebook" height="30">](https://www.facebook.com/s.h.rudra88)
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="instagram" height="30">](https://www.instagram.com/s.h.rudra88/)
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="twitter" height="30">](https://twitter.com/HRudra88)
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codeforces.svg" alt="codeforces" height="30">](https://codeforces.com/profile/s_h_rudra88)
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/codechef.svg" alt="codechef" height="30">](https://www.codechef.com/users/s_h_rudra88)
+## 🛠️ Tech Stack
+
+**Mobile:** Flutter, Dart, Android, Flutter Web  
+**Architecture:** Clean Architecture, BLoC, GetX, OOP  
+**Backend:** REST API, Firebase, JSON, MySQL  
+**Testing & Debugging:** App Testing, Functional Testing, UI Testing Basics, Debugging, Troubleshooting, Bug Fixing  
+**Tools:** Git, GitHub, Android Studio, Jira, Microsoft Teams  
+**Core:** DSA, Algorithms, Performance Optimization  
+**AI:** Prompt Engineering, AI-Assisted Development
 
 ---
 
-### 🚀 GitHub Stats
+## 🚀 Projects
+
+### 🏥 iMed — Hospital Management Platform
+A complete healthcare management platform connecting doctors, patients,
+laboratories, and pharmacies.
+
+`Flutter` `BLoC` `Clean Architecture` `REST API` `Flutter Web`
+
+### 🤖 TeacherFit — AI-Based Health & Fitness App
+An AI-powered health and fitness application designed to provide
+personalized fitness and health-related experiences.
+
+`Flutter` `BLoC` `REST API`
+
+### 👥 FitWellFlow — Employee Management App
+An employee management application for managing employee-related
+operations and workflows.
+
+`Flutter` `BLoC` `REST API`
+
+### 🛒 CraftyBay — E-commerce Application
+A complete e-commerce application with API-driven product and user
+workflows.
+
+`Flutter` `GetX` `Firebase` `REST API`
+
+### 💼 ESOGOL — Business Platform
+A business-focused platform where users can post jobs, sell products,
+find jobs, earn money, and watch video content.
+
+`Flutter` `GetX` `REST API`
+
+### 🗺️ JABO — Route Planning Application
+A route planning application implementing graph algorithms for path finding.
+
+`Java` `Dijkstra` `BFS`
+
+---
+
+## 🏆 Achievements
+
+- 🥇 **2,000+** programming problems solved
+- 🏅 **250+** programming contests participated
+- 🏆 **ICPC Asia Dhaka Regional 2024**
+- 🏆 **4th Place — Rangpur Divisional Collegiate Programming Contest 2024**
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=ShRudra88&show_icons=true&theme=tokyonight" />
@@ -39,13 +87,12 @@ Currently, I'm also exploring **open-source contributions** to collaborate and g
 
 ---
 
-### 📈 Current Focus
-- 🔭 Building production-grade Flutter apps  
-- 🧠 Sharpening DSA, problem-solving, and system design skills  
-- 💡 Learning every day to grow as a better engineer  
-- 🌱 Exploring open-source contributions  
-- 🌎 Aiming for impactful remote opportunities worldwide  
+## 🌍 Connect With Me
 
----
+<p align="left">
+  <a href="https://www.linkedin.com/in/shr88/">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" height="30" alt="LinkedIn">
+  </a>
+</p>
 
-⭐️ _“Code, Learn, Contribute — and keep growing every day.”_
+### 💻 Code • Build • Learn • Grow
