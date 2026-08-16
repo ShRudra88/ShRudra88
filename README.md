@@ -24,44 +24,6 @@ including **ICPC Asia Dhaka Regional 2024**.
 **Core:** DSA, Algorithms, Performance Optimization  
 **AI:** Prompt Engineering, AI-Assisted Development
 
----
-
-## 🚀 Projects
-
-### 🏥 iMed — Hospital Management Platform
-A complete healthcare management platform connecting doctors, patients,
-laboratories, and pharmacies.
-
-`Flutter` `BLoC` `Clean Architecture` `REST API` `Flutter Web`
-
-### 🤖 TeacherFit — AI-Based Health & Fitness App
-An AI-powered health and fitness application designed to provide
-personalized fitness and health-related experiences.
-
-`Flutter` `BLoC` `REST API`
-
-### 👥 FitWellFlow — Employee Management App
-An employee management application for managing employee-related
-operations and workflows.
-
-`Flutter` `BLoC` `REST API`
-
-### 🛒 CraftyBay — E-commerce Application
-A complete e-commerce application with API-driven product and user
-workflows.
-
-`Flutter` `GetX` `Firebase` `REST API`
-
-### 💼 ESOGOL — Business Platform
-A business-focused platform where users can post jobs, sell products,
-find jobs, earn money, and watch video content.
-
-`Flutter` `GetX` `REST API`
-
-### 🗺️ JABO — Route Planning Application
-A route planning application implementing graph algorithms for path finding.
-
-`Java` `Dijkstra` `BFS`
 
 ---
 
