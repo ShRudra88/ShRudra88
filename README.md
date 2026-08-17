@@ -27,7 +27,7 @@ including **ICPC Asia Dhaka Regional 2024**.
 
 ---
 
-## 🏆 Achievements
+## 🏆 Competitive Programming
 
 - 🥇 **2,000+** programming problems solved
 - 🏅 **250+** programming contests participated
