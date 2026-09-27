@@ -2,7 +2,7 @@
 
 ### Mobile Application Developer | Flutter & Dart
 
-Mobile Application Developer with **2+ years of experience** building
+Mobile Application Developer with **3+ years of experience** building
 cross-platform applications using **Flutter and Dart**.
 
 Experienced in **BLoC, GetX, REST APIs, Firebase, Clean Architecture,
