@@ -17,7 +17,7 @@ Experienced in **Clean Architecture, BLoC, GetX, Riverpod, REST APIs, Firebase, 
 - **Languages:** Dart, Java, Python, C++, C, SQL
 - **Mobile:** Flutter (Android, iOS, Web), BLoC, GetX, Riverpod, Clean Architecture, Responsive UI, Google Play Publishing
 - **Backend & Databases:** Spring Boot, REST APIs, Firebase (Auth, Firestore), MySQL, Oracle Database
-- **AI & Automation:** AI API Integration (Gemini, Groq), AI-Assisted Development, Prompt Engineering
+- **AI & Automation:** AI API Integration, AI-Assisted Development, Prompt Engineering
 - **Tools & Workflow:** Git, GitHub, GitHub Actions, GitLab, Jira, Android Studio, VS Code
 - **Core CS:** Data Structures, Algorithms, OOP, Debugging, Performance Optimization
 
